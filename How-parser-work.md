@@ -1,4 +1,4 @@
-The pins are parsed when they are pinned or update
+The posts are parsed when they are pinned or update
 
 for now the webpage you see won't be updated unless you press refresh button of your web browser, or **F5** on windows
 
