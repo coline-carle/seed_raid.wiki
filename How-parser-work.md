@@ -25,8 +25,10 @@ For the parser to be able to sort out these two informations they should always 
 
 # Supported Date format
 * Sunday, 25.02
-* 25 Feb
-* 25 February
+* Feb 25
+* Feb 25th
+* February 25
+* February 25th
 * 25/02/18 (eu channels)
 * 25/02/2018 (eu channels)
 * 25.02.2018 (eu channels)
