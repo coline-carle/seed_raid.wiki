@@ -20,11 +20,12 @@ For the parser to be able to sort out these two informations they should always 
 
 
 # Time format
+Date is supposed to be EST for us channels and CET for eu channels
 * 2200 EST
 * 22:00 
 * 10:00 PM
 
-# Supported Date format
+# Date format
 * Sunday, 25.02
 * Feb 25
 * Feb 25th
