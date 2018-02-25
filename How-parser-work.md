@@ -22,6 +22,7 @@ For the parser to be able to sort out these two informations they should always 
 # Time format
 * 2200 EST
 * 22:00 
+* 10:00 PM
 
 # Supported Date format
 * Sunday, 25.02
