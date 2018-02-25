@@ -1,12 +1,56 @@
-The posts are parsed when they are pinned or update
+## Parser tolerances
+* only one raid in a single pin
+* The parser is not case sensitive
+* Punctuation (or absence of punctuation) is important
+* white space between word is not important
+* position of the information in the document is not important, though if multiple part of the document match the information only the first one will be taken into account
+* any text before and after the information is ignored
 
-for now the webpage you see won't be updated unless you press refresh button of your web browser, or **F5** on windows
+## Required information
+The following 3 part are describing information that are required in the template for it to be listed on the website
 
-The information that are mandatory for parsing being successful
-* **the format**: *ex: 50 ff / 100 Mix / 200 mixed /100 slr* That means if you choose to name your raid "slr 1" then use keyword seeds: 100, it won't work please always use *{size) {type}*
-* **the date**: *ex: 20/02/2017 (dd/mm/yyyy for eu, mm/dd/yyy)* and other variations used by organizers like *Sunday, February 18th*. Note that if you use word for month February and you make the typo Febuary, my parser won't be able to understand it.
-* **the time**: *ex 22:10 / 10:00 pm*
+### Raid Size/Format
+For the parser to be able to sort out these two informations they should always come in pair like "100 SLR"
+* 100 SLR
+* 100 Foxflower
+* 100 fox
+* 100 ff
+* 100 Dreamleaf
+* 100 DL
 
-There is no requirement on where this informations should be in the pin, but if the same information is parsed twice: The first one will be used, other will be ignored
 
-There's probably few variation in the way people write their template, I'll add them when I see them, be patient.
+# Time format
+* 2200 EST
+* 22:00 
+
+# Supported Date format
+* Sunday, 25.02
+* 25 Feb
+* 25 February
+* 25/02/18 (eu channels)
+* 25/02/2018 (eu channels)
+* 25.02.2018 (eu channels)
+* 02/25/18 (us channels)
+* 02/25/2018 (us channels)
+* 02.25.2018 (us channels)
+
+## Roster
+* Organizer is always listed in the roster
+* all other discord member mentioned in the post are added to the roster
+* all members following a **separator** keyword like backup or standby are added in the second (standby) roster
+
+### Backup separators
+* stand-by
+* standby
+* stand by
+* backup
+* backups
+
+## Upcoming Raids pins
+To avoid having a new bug report each time you make a new raid I added some keyword that will make the parser completely ignore the pin
+
+* upcoming events
+* upcoming raids
+* scheduled raids
+* scheduled events 
+ 
