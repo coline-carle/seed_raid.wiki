@@ -27,6 +27,7 @@ Date is supposed to be EST for us channels and CET for eu channels
 
 # Date format
 * Sunday, 25.02
+* Sunday, 25/02
 * Feb 25
 * Feb 25th
 * February 25
